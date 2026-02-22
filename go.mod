@@ -21,7 +21,7 @@ require (
 	github.com/volcengine/volcengine-go-sdk v1.1.1
 	github.com/yincongcyincong/langchaingo v0.0.2
 	github.com/yincongcyincong/mcp-client-go v0.0.19
-	golang.org/x/text v0.24.0
+	golang.org/x/text v0.31.0
 	google.golang.org/genai v1.7.0
 	gopkg.in/natefinch/lumberjack.v2 v2.0.0
 )
@@ -142,12 +142,12 @@ require (
 	go.opentelemetry.io/otel/metric v1.35.0 // indirect
 	go.opentelemetry.io/otel/trace v1.35.0 // indirect
 	go.starlark.net v0.0.0-20230302034142-4b1e35fe2254 // indirect
-	golang.org/x/crypto v0.37.0 // indirect
+	golang.org/x/crypto v0.45.0 // indirect
 	golang.org/x/exp v0.0.0-20250218142911-aa4b98e5adaa // indirect
-	golang.org/x/net v0.39.0 // indirect
+	golang.org/x/net v0.47.0 // indirect
 	golang.org/x/oauth2 v0.25.0 // indirect
-	golang.org/x/sync v0.13.0 // indirect
-	golang.org/x/sys v0.32.0 // indirect
+	golang.org/x/sync v0.18.0 // indirect
+	golang.org/x/sys v0.38.0 // indirect
 	golang.org/x/time v0.9.0 // indirect
 	google.golang.org/api v0.218.0 // indirect
 	google.golang.org/genproto v0.0.0-20241021214115-324edc3d5d38 // indirect
